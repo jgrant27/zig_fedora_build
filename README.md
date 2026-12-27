@@ -1,3 +1,5 @@
+[![GitProof: Cryptographically Sealed](https://gitproof.legendrail.com/badge.svg)](https://gitproof.legendrail.com)
+
 # Build Zig Lang on Fedora Linux
 
 # ![zig](img/zig.png) + ![fedora](img/fedora.png)
